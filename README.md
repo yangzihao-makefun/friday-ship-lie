@@ -1,9 +1,9 @@
 # friday-ship-lie
 
-It is a tiny change, the tests are green, and if anything breaks we will definitely see it before Monday.
+[![make.fun](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/yangzihao-makefun/friday-ship-lie/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/leaderboard)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/yangzihao-makefun/friday-ship-lie/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be)
 
-Bounty: https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be
+A make.fun bounty entry for [u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be](https://make.fun/bounty/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be).
 
-![badge](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be.svg)
-![rank](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/yangzihao-makefun/friday-ship-lie/rank.svg)
-![reward](https://make.fun/badge/u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be/yangzihao-makefun/friday-ship-lie/reward.svg)
+Run: `python3 main.py`
